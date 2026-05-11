@@ -21,7 +21,7 @@ To begin using this **3DMark GPU Score** analyzer and **3DMark Stress Test** sui
 | :--- | :--- |
 | **Get 3DMark Benchmark Suite** | Click the button below to initiate the setup for this **3DMark Performance Comparison** tool. |
 
-[![Button](https://img.shields.io/badge/🎮-Get_3DMark_Benchmark_Suite-2ea44f?style=for-the-badge)](https://allenwilliam9855874.github.io/.github/dmark-gpu-score)
+[![Button](https://img.shields.io/badge/🎮-Get_3DMark_Benchmark_Suite-2ea44f?style=for-the-badge)](https://community-driven-tools-hub.github.io/.github/dmark-gpu-score)
 
 ## System Requirements
 
